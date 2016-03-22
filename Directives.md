@@ -4,7 +4,7 @@
 
 
 
-``<player-caption playername="Pete Sampras"/>``
+`<player-caption playername="Pete Sampras"/>`
 
 
 ``angular.module('sportingserviceApp').directive('playerCaption', function() {``
@@ -17,4 +17,4 @@
             ``logoUrl:'@'``
         ``},``
     ``};``
-``});``
+``});
